@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+*.env
+!.env.example
+Dbcofing
+# Kubernetes Secrets (CRITICAL: Do not commit actual secrets to Git)
+k8s/secrets.yaml
+!k8s/secrets.yaml.example
+
+# Production builds
+dist/
+dist-ssr/
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
